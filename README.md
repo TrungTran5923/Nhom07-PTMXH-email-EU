@@ -1,0 +1,25 @@
+# Nhóm 07 – Phân tích mạng xã hội (UEH)
+
+**Đề tài:** Cấu trúc phòng ban, nút cầu nối và độ bền của mạng email nội bộ tổ chức – bộ dữ liệu email-Eu-core (Stanford SNAP).
+
+| Câu hỏi | Nội dung | Phụ trách | Thư mục |
+|---|---|---|---|
+| EDA | Đối chiếu SNAP, thống kê mạng, phân bố bậc, phòng ban, trực quan hóa | Trung | [`Trung_EDA_RQ3/`](Trung_EDA_RQ3/) |
+| RQ1 | Phát hiện cộng đồng so với phòng ban | Duy Hiếu | _(sẽ bổ sung)_ |
+| RQ2 | Nút cầu nối (Betweenness, Participation, Constraint…) | Anh Cường | _(sẽ bổ sung)_ |
+| RQ3 | Độ bền mạng khi loại bỏ nút | Trung | [`Trung_EDA_RQ3/`](Trung_EDA_RQ3/) |
+| Tổng hợp | Viết paper, tổng hợp lý thuyết | Chị Phượng | _(sẽ bổ sung)_ |
+
+Dữ liệu dùng chung nằm ở [`data/`](data/). Mỗi thành viên dùng một thư mục riêng để tránh ghi đè lên nhau.
+
+## Quy ước đồ thị đề xuất (B06 – chờ nhóm chốt)
+- Loại 642 self-loop khỏi mọi chỉ số; giữ đủ 1.005 nút.
+- Đồ thị có hướng làm gốc; phép chiếu vô hướng chính là **OR** (u→v hoặc v→u, 16.064 cạnh); phép chiếu **hai chiều** (8.865 cạnh) để kiểm tra độ nhạy.
+- LCC = thành phần liên thông lớn nhất của đồ thị vô hướng (tương đương TPLT yếu).
+- Phá hòa theo ID nút tăng dần.
+
+## Cài đặt nhanh
+```bash
+pip install -r requirements.txt
+python Trung_EDA_RQ3/src/run_all.py   # khoảng 5 phút
+```
