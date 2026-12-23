@@ -18,6 +18,11 @@ Dữ liệu dùng chung nằm ở [`data/`](data/). Mỗi thành viên dùng m�
 - LCC = thành phần liên thông lớn nhất của đồ thị vô hướng (tương đương TPLT yếu).
 - Phá hòa theo ID nút tăng dần.
 
+## Chạy lại toàn bộ trên Colab
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TrungTran5923/Nhom07-PTMXH-email-EU/blob/main/Nhom07_email_EU_Chuong3-7.ipynb)
+
+Notebook `Nhom07_email_EU_Chuong3-7.ipynb` tự lấy repo, chạy EDA, RQ1, RQ2, RQ3, tích hợp và hiện toàn bộ bảng, hình của chương 3–7 (khoảng 6–10 phút). Mở bằng File → Save a copy in Drive rồi Runtime → Run all.
+
 ## Cài đặt nhanh
 ```bash
 pip install -r requirements.txt
