@@ -27,4 +27,4 @@ SOURCE = "Nguồn: email-Eu-core, Stanford SNAP (Leskovec và cộng sự, 2007;
 def footnote(fig, text=SOURCE, y=-0.02):
     import textwrap
     width = int(fig.get_figwidth() * 15.5)
-    fig.text(0.01, y, textwrap.fill(text, width), fontsize=7.5, color=TEXT2, ha="left", va="top")
+    fig.text(0.01, y, "\n".join(textwrap.wrap(text, width)), fontsize=7.5, color=TEXT2, ha="left", va="top")

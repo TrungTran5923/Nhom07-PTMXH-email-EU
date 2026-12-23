@@ -1,0 +1,51 @@
+{
+  "complete_three_methods": true,
+  "original_igraph_design_completed": true,
+  "infomap_backend": "igraph",
+  "implementations": {
+    "Louvain": "NetworkX 3.6.1 prior runs",
+    "Label Propagation": "NetworkX 3.6.1 asynchronous LPA prior runs",
+    "Infomap": "igraph 0.11.9"
+  },
+  "prior_results_reused": true,
+  "algorithms": [
+    "Louvain",
+    "Infomap",
+    "Label Propagation"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "n_baseline_per_seed": 100,
+  "infomap_trials": 1,
+  "louvain_resolution": 1.0,
+  "n_nodes": 1005,
+  "n_edges": 16064,
+  "isolates": 19,
+  "isolate_rule": "singleton fixed; algorithm on active graph; evaluation on full graph + active sensitivity",
+  "baseline_rule": "permute memberships on active nodes, preserve size and singleton isolates",
+  "representative_rule": "max mean ARI active vs other seeds, tie smaller seed; no department used",
+  "representative_seeds": {
+    "Louvain": 44,
+    "Infomap": 50,
+    "Label Propagation": 42
+  },
+  "python": "3.13.18",
+  "networkx": "3.7",
+  "igraph": "0.11.9",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "matplotlib": "3.10.0",
+  "layout_seed": 42,
+  "runtime_note": "algorithm only; hardware dependent"
+}

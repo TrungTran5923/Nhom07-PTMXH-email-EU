@@ -1,0 +1,4 @@
+algorithm,selected_seed,mean_ARI_to_other_seeds_active,selection_rule
+Louvain,44,0.8184575416423889,max_mean_pairwise_ARI_active_then_smallest_seed
+Infomap,50,0.9737364856822831,max_mean_pairwise_ARI_active_then_smallest_seed
+Label Propagation,42,0.8888888888888888,max_mean_pairwise_ARI_active_then_smallest_seed

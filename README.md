@@ -5,14 +5,14 @@
 | Câu hỏi | Nội dung | Phụ trách | Thư mục |
 |---|---|---|---|
 | EDA | Đối chiếu SNAP, thống kê mạng, phân bố bậc, phòng ban, trực quan hóa | Trung | [`Trung_EDA_RQ3/`](Trung_EDA_RQ3/) |
-| RQ1 | Phát hiện cộng đồng so với phòng ban | Duy Hiếu | _(sẽ bổ sung)_ |
-| RQ2 | Nút cầu nối (Betweenness, Participation, Constraint…) | Anh Cường | _(sẽ bổ sung)_ |
+| RQ1 | Phát hiện cộng đồng so với phòng ban | Duy Hiếu | kết quả gốc: [`data/rq1_results/`](data/rq1_results/); bảng, hình theo outline: [`Tong_hop_Chuong3-7/`](Tong_hop_Chuong3-7/) |
+| RQ2 | Nút cầu nối (Betweenness, Participation, Constraint…) | Anh Cường (bản chạy của Trung để đối chiếu) | [`Tong_hop_Chuong3-7/`](Tong_hop_Chuong3-7/) |
 | RQ3 | Độ bền mạng khi loại bỏ nút | Trung | [`Trung_EDA_RQ3/`](Trung_EDA_RQ3/) |
-| Tổng hợp | Viết paper, tổng hợp lý thuyết | Chị Phượng | _(sẽ bổ sung)_ |
+| Tổng hợp | Viết paper, tổng hợp lý thuyết | Chị Phượng | bản ghép chương 3–7: [`Tong_hop_Chuong3-7/report/`](Tong_hop_Chuong3-7/report/) |
 
 Dữ liệu dùng chung nằm ở [`data/`](data/). Mỗi thành viên dùng một thư mục riêng để tránh ghi đè lên nhau.
 
-## Quy ước đồ thị đề xuất (B06 – chờ nhóm chốt)
+## Quy ước đồ thị (B06 – đã dùng thống nhất ở EDA, RQ1, RQ2, RQ3)
 - Loại 642 self-loop khỏi mọi chỉ số; giữ đủ 1.005 nút.
 - Đồ thị có hướng làm gốc; phép chiếu vô hướng chính là **OR** (u→v hoặc v→u, 16.064 cạnh); phép chiếu **hai chiều** (8.865 cạnh) để kiểm tra độ nhạy.
 - LCC = thành phần liên thông lớn nhất của đồ thị vô hướng (tương đương TPLT yếu).
@@ -21,5 +21,8 @@ Dữ liệu dùng chung nằm ở [`data/`](data/). Mỗi thành viên dùng m�
 ## Cài đặt nhanh
 ```bash
 pip install -r requirements.txt
-python Trung_EDA_RQ3/src/run_all.py   # khoảng 5 phút
+python Trung_EDA_RQ3/src/run_all.py          # EDA + RQ3, khoảng 5 phút
+python Tong_hop_Chuong3-7/src/rq1_figs.py    # B09, B10, H07–H10 từ kết quả RQ1
+python Tong_hop_Chuong3-7/src/rq2.py         # RQ2: B11, H11–H14
+python Tong_hop_Chuong3-7/src/extra_figs.py  # H02, H05, H18
 ```
